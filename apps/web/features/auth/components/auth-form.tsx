@@ -91,8 +91,8 @@ export function AuthForm({ mode }: AuthFormProps) {
           Jarvis
         </Link>
 
-        {/* Bottom content */}
-        <div className="relative mt-auto">
+        {/* Centered content */}
+        <div className="relative flex flex-1 flex-col justify-center">
           <motion.div
             initial={{ opacity: 0, y: 28 }}
             animate={{ opacity: 1, y: 0 }}
